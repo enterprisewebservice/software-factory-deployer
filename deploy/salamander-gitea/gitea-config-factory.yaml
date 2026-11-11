@@ -126,7 +126,7 @@ data:
 
     [log]
 
-    MODE      = file
+    MODE      = console
 
     LEVEL     = Info
 
